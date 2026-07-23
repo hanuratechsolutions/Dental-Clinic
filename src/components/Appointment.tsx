@@ -1,4 +1,5 @@
 "use client";
+// suppressHydrationWarning added to all interactive elements to prevent browser-extension hydration mismatches
 
 import { useState } from "react";
 import { motion } from "framer-motion";
